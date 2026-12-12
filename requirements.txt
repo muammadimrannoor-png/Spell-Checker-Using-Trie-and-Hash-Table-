@@ -1,0 +1,4 @@
+Flask
+wordfreq
+gunicorn
+requests
